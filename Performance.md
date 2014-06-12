@@ -28,14 +28,14 @@ How does FsPickler compare against other .Net serialization libraries in terms o
 
 [[perf/list.png]]
 
-### Test 8: F# binary tree
+### Test 8: Array 3D (float, 200 x 200 x 200)
 
-[[perf/fsharpBinTree.png]]
+[[perf/array3D.png]]
 
 ### Test 9: F# Quotation
 
 [[perf/quotation.png]]
 
-### Test 10: Cyclic Object Graph
+### Test 10: Random object graph (n = 500, Pb = 20%)
 
-[[perf/cyclic.png]]
+[[perf/random.png]]
